@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرحبا بك!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        
+        <p>سعيدون بزيارتك! استمتع بتجربة رائعة معنا.</p>
+        <a href="#" class="btn">ابدأ الآن</a>
+    </div>
+</body>
+</html>
+/* ---- Reset ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* ---- خلفية جذابة ---- */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+}
+
+/* ---- الحاوية الرئيسية ---- */
+.welcome-container {
+    text-align: center;
+    background-color: rgba(0,0,0,0.4);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* ---- العناوين ---- */
+.welcome-container h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.welcome-container p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* ---- زر جميل ---- */
+.welcome-container .btn {
+    background-color: #ff7e5f;
+    padding: 12px 30px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.welcome-container .btn:hover {
+    background-color: #feb47b;
+    transform: scale(1.05);
+}
+
+/* ---- تأثير دخول الصفحة ---- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* ---- تصميم متجاوب ---- */
+@media (max-width: 600px) {
+    .welcome-container h1 {
+        font-size: 2rem;
+    }
+    .welcome-container p {
+        font-size: 1rem;
+    }
+}
